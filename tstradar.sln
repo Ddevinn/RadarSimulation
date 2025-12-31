@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34616.47
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "tstradar", "tstradar.vcxproj", "{A05EE107-D424-4F4F-9EFA-1E5DFBB893AA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A05EE107-D424-4F4F-9EFA-1E5DFBB893AA}.Debug|x64.ActiveCfg = Debug|x64
+		{A05EE107-D424-4F4F-9EFA-1E5DFBB893AA}.Debug|x64.Build.0 = Debug|x64
+		{A05EE107-D424-4F4F-9EFA-1E5DFBB893AA}.Release|x64.ActiveCfg = Release|x64
+		{A05EE107-D424-4F4F-9EFA-1E5DFBB893AA}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E1F3C2EB-8439-49B0-8465-F9A3428CA067}
+	EndGlobalSection
+EndGlobal
